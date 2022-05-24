@@ -2,21 +2,24 @@
 ## Saad:
 1. What did I do yesterday?
 
-2. What did I do yesterday?
+2. What am I doing today?
 
 3. What are my blockers?
 
 ## Daniel:
 1. What did I do yesterday?
 
-2. What did I do yesterday?
+2. What am I doing today?
 
 3. What are my blockers?
 
 ## Elliot:
 
 1. What did I do yesterday?
+Configured the carbon interface API and did wireframes for the application. These can be accessed here:https://www.figma.com/file/BRKk2sU4KZLonFjBTjhdFv/Carbon-Tracker?node-id=11%3A55
 
-2. What did I do yesterday?
+2. What am I doing today?
+Basic structure of the website, specifically the homepage and the about section. 
 
 3. What are my blockers?
+I have pretty intense time restrictions outside of class hours. 
