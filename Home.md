@@ -8,10 +8,14 @@
 
 ## Daniel:
 1. What did I do yesterday?
+Found and fetched the news api with the correct query parameters and request options.
 
 2. What am I doing today?
+Utilizing that fetched response to obtain the news articles and render them into the page via cards.
 
 3. What are my blockers?
+Running on 1 hour of sleep
+
 
 ## Elliot:
 
